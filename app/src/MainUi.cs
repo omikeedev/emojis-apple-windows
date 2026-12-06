@@ -25,7 +25,7 @@ namespace EmojisApple
     {
         static readonly int[] Samples = { 0x1F602, 0x1F979, 0x1F525, 0x1F44D, 0x2764, 0x1F60D, 0x1F680, 0x1F355 };
         public const string FontUrl = "https://github.com/samuelngs/apple-emoji-ttf/releases/latest/download/AppleColorEmoji-Windows.ttf";
-        const string Version = "v1.0";
+        const string Version = "v1.0.1";
 
         public readonly Window Win;
         readonly IInstaller installer;
