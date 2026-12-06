@@ -1,8 +1,17 @@
 using System;
+using System.Reflection;
 using System.Runtime.Versioning;
 using System.Windows;
 
 [assembly: TargetFramework(".NETFramework,Version=v4.8", FrameworkDisplayName = ".NET Framework 4.8")]
+[assembly: AssemblyTitle("Mudar Emojis")]
+[assembly: AssemblyDescription("Troca os emojis do Windows pelos do iPhone")]
+[assembly: AssemblyCompany("Mikeedev")]
+[assembly: AssemblyProduct("Mudar Emojis")]
+[assembly: AssemblyCopyright("Copyright © 2026 Mikeedev")]
+[assembly: AssemblyVersion("1.0.2.0")]
+[assembly: AssemblyFileVersion("1.0.2.0")]
+[assembly: AssemblyInformationalVersion("1.0.2")]
 
 namespace EmojisApple
 {
