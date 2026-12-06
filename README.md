@@ -47,6 +47,8 @@ O app não coleta nem envia nenhum dado seu. A única conexão que ele faz é co
 
 ## Code signing policy
 
+Free code signing provided by [SignPath.io](https://about.signpath.io), certificate by [SignPath Foundation](https://signpath.org) (pedido em análise).
+
 - Autor, revisor e aprovador das versões: [omikeedev](https://github.com/omikeedev)
 - Todo `.exe` publicado sai do GitHub Actions a partir deste repositório ([release.yml](.github/workflows/release.yml)).
 - Pra desfazer, o próprio app tem o botão **Voltar pros emojis do Windows** (ou o `bat/Restaurar Emojis Windows.bat`).
