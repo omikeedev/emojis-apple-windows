@@ -1,0 +1,32 @@
+name: release
+
+on:
+  push:
+    tags: ['v*']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build
+        shell: powershell
+        run: ./app/build.ps1
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: EmojisApple
+          path: app/bin/EmojisApple.exe
+
+      - name: Release
+        if: startsWith(github.ref, 'refs/tags/')
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          $hash = (Get-FileHash app/bin/EmojisApple.exe -Algorithm SHA256).Hash
+          gh release create "${{ github.ref_name }}" app/bin/EmojisApple.exe --title "${{ github.ref_name }}" --generate-notes --notes "SHA256: ``$hash``"
