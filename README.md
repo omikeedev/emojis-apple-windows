@@ -41,9 +41,20 @@ Não precisa de Visual Studio. O compilador C# que vem no Windows dá conta:
 
 A pasta `bat` tem a versão em script, pra quem prefere ler tudo num arquivo só.
 
+## Privacidade
+
+O app não coleta nem envia nenhum dado seu. A única conexão que ele faz é com o GitHub, pra baixar a fonte de emojis do projeto [samuelngs/apple-emoji-ttf](https://github.com/samuelngs/apple-emoji-ttf) (uma prévia de alguns emojis ao abrir e a fonte inteira quando você clica em Instalar).
+
+## Code signing policy
+
+- Autor, revisor e aprovador das versões: [omikeedev](https://github.com/omikeedev)
+- Todo `.exe` publicado sai do GitHub Actions a partir deste repositório ([release.yml](.github/workflows/release.yml)).
+- Pra desfazer, o próprio app tem o botão **Voltar pros emojis do Windows** (ou o `bat/Restaurar Emojis Windows.bat`).
+
 ## Créditos
 
 - Fonte dos emojis: [samuelngs/apple-emoji-ttf](https://github.com/samuelngs/apple-emoji-ttf). O app baixa direto da página de releases desse projeto.
+- O ícone e todo o código são deste projeto. Os emojis da Apple não vão dentro do `.exe`: são baixados na hora.
 - Fonte da interface: [Poppins](https://fonts.google.com/specimen/Poppins) (SIL Open Font License).
 
 Projeto independente, sem relação com a Apple. Os emojis da Apple são propriedade da Apple Inc.
